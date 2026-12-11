@@ -1,0 +1,18 @@
+DC rows 2018-2024: 140
+
+States 29 | state-quarters 812 | equivalent full-DDD obs 1624
+  log emp naive                b= 0.0397 se=0.0131
+  log emp de-trended (paper)   b= 0.0009 se=0.0044
+
+States 28 | state-quarters 784 | equivalent full-DDD obs 1568
+  log emp naive                b= 0.0402 se=0.0136
+  log emp de-trended (paper)   b=-0.0009 se=0.0042
+  log HirA  naive        b= 0.0245 se=0.0107 n=1568
+  log HirA  de-trended   b=-0.0088 se=0.0062 n=1568
+  log Sep   naive        b= 0.0265 se=0.0117 n=1568
+  log Sep   de-trended   b=-0.0045 se=0.0049 n=1568
+  log EarnS naive        b=-0.0020 se=0.0052 n=1568
+  log EarnS de-trended   b=-0.0036 se=0.0043 n=1568
+
+pre-trend slope enforce x t: 0.0029 se 0.0010
+all states naive: b=0.0150 se=0.0128 states=50

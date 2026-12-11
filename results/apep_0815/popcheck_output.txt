@@ -1,0 +1,5 @@
+lempgap   annual change: enforcing  0.0122  waiver -0.0001  difference  0.0123
+lpopgap   annual change: enforcing  0.0131  waiver  0.0029  difference  0.0101
+lrategap  annual change: enforcing -0.0009  waiver -0.0031  difference  0.0022
+annual DDD Q3 2020-24 on lempgap:  0.0305 (0.0100)
+annual DDD Q3 2020-24 on lrategap:  0.0051 (0.0059)

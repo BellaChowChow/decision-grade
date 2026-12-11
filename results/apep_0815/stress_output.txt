@@ -1,0 +1,63 @@
+== A. Replication (45-54 vs 55-64, 2018Q1-2024Q4)
+A1 naive DDD                                                            0.0397 (0.0131)
+A2 paper de-trended (trend fit on full sample incl. post)               0.0009 (0.0044)
+== B. Same design, age group the FRA age change never touched
+B1 35-44 vs 55-64 naive                                                -0.0024 (0.0120)
+B2 35-44 vs 55-64 paper de-trended                                     -0.0029 (0.0061)
+B3 55-64 vs 65+ naive (no one subject to time limits)                  -0.0011 (0.0095)
+B4 55-64 vs 65+ paper de-trended                                        0.0077 (0.0061)
+== C. Where the trend is fit
+C1 trend fit on pre-period only (2018Q1-2023Q2), extrapolated           0.0008 (0.0046)
+C2 trend fit on pre-COVID only (2018Q1-2019Q4), extrapolated            0.0241 (0.0095)
+C3 trend fit on post-suspension-era only (2021Q1-2023Q2)               -0.0066 (0.0024)
+== D. Placebo in time: paper's de-trended estimator on pre-period data only (fake start dates)
+   fake start 2020Q1: -0.0059 (0.0028) *
+   fake start 2020Q2: -0.0047 (0.0028) 
+   fake start 2020Q3: -0.0032 (0.0026) 
+   fake start 2020Q4:  0.0002 (0.0020) 
+   fake start 2021Q1:  0.0041 (0.0016) *
+   fake start 2021Q2:  0.0063 (0.0014) *
+   fake start 2021Q3:  0.0085 (0.0020) *
+   fake start 2021Q4:  0.0096 (0.0026) *
+   fake start 2022Q1:  0.0086 (0.0030) *
+   fake start 2022Q2:  0.0076 (0.0032) *
+   fake start 2022Q3:  0.0064 (0.0032) *
+   fake start 2022Q4:  0.0054 (0.0031) 
+== E. Longer post period (through 2025Q2, before the 2025 law's SNAP changes)
+E1 naive, post 2023Q3-2025Q2                                            0.0416 (0.0140)
+E2 paper de-trended, post 2023Q3-2025Q2                                 0.0004 (0.0048)
+E3 pre-period trend, post 2023Q3-2025Q2                                -0.0002 (0.0054)
+== F. Event study (ref = 2023Q2, the true last pre quarter)
+ qtr_num       b     se
+       1 -0.0554 0.0207
+       2 -0.0528 0.0200
+       3 -0.0516 0.0198
+       4 -0.0522 0.0189
+       5 -0.0490 0.0174
+       6 -0.0468 0.0164
+       7 -0.0462 0.0157
+       8 -0.0432 0.0147
+       9 -0.0406 0.0137
+      10 -0.0379 0.0126
+      11 -0.0374 0.0121
+      12 -0.0354 0.0107
+      13 -0.0306 0.0096
+      14 -0.0284 0.0088
+      15 -0.0244 0.0081
+      16 -0.0180 0.0070
+      17 -0.0146 0.0057
+      18 -0.0110 0.0042
+      19 -0.0080 0.0037
+      20 -0.0042 0.0024
+      21 -0.0014 0.0010
+      23  0.0026 0.0011
+      24  0.0051 0.0019
+      25  0.0077 0.0030
+      26  0.0091 0.0037
+      27  0.0118 0.0047
+      28  0.0142 0.0055
+== G. Scale
+45-54 private employment, 18 enforcing states, 2023Q2: 9,419,494
+  paper point 0.0005: 4,710 jobs; per 100 of paper's 500,000 affected: 0.9
+  paper CI upper 0.0091: 85,943 jobs; per 100 of paper's 500,000 affected: 17.2
+  paper MDE80 2.8*SE: 116,048 jobs; per 100 of paper's 500,000 affected: 23.2
